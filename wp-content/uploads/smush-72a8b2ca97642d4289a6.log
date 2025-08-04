@@ -1,0 +1,386 @@
+[2020-10-12 08:13:48 : INFO] - Re_Smush_It_Task server status: Online 
+[2020-10-12 08:13:48 : INFO] - 
+ 
+[2020-10-12 08:13:48 : INFO] - Header for logs at time:  Mon, 12 Oct 2020 08:13:48 +0000 on https://www.cabledesign.com 
+[2020-10-12 08:13:48 : INFO] - WP: 5.5.1 
+[2020-10-12 08:13:48 : INFO] - PHP: 7.4.8 (fpm-fcgi, Linux iZrj9bfu19n37vyjbd6oqvZ 4.18.0-193.el8.x86_64 #1 SMP Fri May 8 10:59:10 UTC 2020 x86_64) 
+[2020-10-12 08:13:48 : INFO] - MySQL: 5.7.31 
+[2020-10-12 08:13:48 : INFO] - WPLANG: en_US 
+[2020-10-12 08:13:48 : INFO] - Server: nginx/1.18.0 
+[2020-10-12 08:13:48 : INFO] - Outbound connections: N 
+[2020-10-12 08:13:48 : INFO] - safe_mode: 0 
+[2020-10-12 08:13:48 : INFO] - max_execution_time: 600 
+[2020-10-12 08:13:48 : INFO] - memory_limit: 192M (used: 12.7M | 6M) 
+[2020-10-12 08:13:48 : INFO] - multisite: N 
+[2020-10-12 08:13:48 : INFO] - openssl: OpenSSL 1.1.1c FIPS  28 May 2019 
+[2020-10-12 08:13:53 : INFO] - A total of 239 tasks of type smush found and will be processed in this iteration 
+[2020-10-12 08:13:53 : INFO] - Set semaphore last lock (smush) time to 2020-10-12 08:13:53 
+[2020-10-12 08:13:53 : INFO] - Semaphore lock (smush) complete 
+[2020-10-12 08:13:53 : INFO] - Processing task with ID : 1, and type 'smush' 
+[2020-10-12 08:13:53 : INFO] - Re_Smush_It_Task - Attachment ID : 874, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:13:53 : INFO] - 95 
+[2020-10-12 08:13:56 : INFO] - Backing up the original image - 2020/09/en-104356-updraft-pre-smush-original.jpg 
+[2020-10-12 08:13:56 : INFO] - Re_Smush_It_Task - Attachment ID : 874, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:13:56 : INFO] - 95 
+[2020-10-12 08:13:58 : INFO] - Re_Smush_It_Task - Attachment ID : 874, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:13:58 : INFO] - 95 
+[2020-10-12 08:14:00 : INFO] - Re_Smush_It_Task - Attachment ID : 874, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:00 : INFO] - 95 
+[2020-10-12 08:14:01 : INFO] - Re_Smush_It_Task - Attachment ID : 874, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:01 : INFO] - 95 
+[2020-10-12 08:14:03 : INFO] - Re_Smush_It_Task - Attachment ID : 874, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:03 : INFO] - 95 
+[2020-10-12 08:14:04 : INFO] - Re_Smush_It_Task - Attachment ID : 874, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:04 : INFO] - 95 
+[2020-10-12 08:14:06 : INFO] - Re_Smush_It_Task - Attachment ID : 874, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:06 : INFO] - 95 
+[2020-10-12 08:14:07 : INFO] - Successfully optimized the image - /data/wwwroot/www.cabledesign.com/wp-content/uploads/2020/09/en-104356.jpg.The file was compressed from 268.50 KB to 211.31 KB saving 21.3 percent using WP-Optimize 
+[2020-10-12 08:14:07 : INFO] - Completed processing task with ID : 1, and type 'smush' 
+[2020-10-12 08:14:07 : INFO] - Processing task with ID : 2, and type 'smush' 
+[2020-10-12 08:14:07 : INFO] - Re_Smush_It_Task - Attachment ID : 871, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:07 : INFO] - 95 
+[2020-10-12 08:14:09 : INFO] - Backing up the original image - 2020/09/en-ss-141739-updraft-pre-smush-original.jpg 
+[2020-10-12 08:14:09 : INFO] - Re_Smush_It_Task - Attachment ID : 871, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:09 : INFO] - 95 
+[2020-10-12 08:14:11 : INFO] - Re_Smush_It_Task - Attachment ID : 871, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:11 : INFO] - 95 
+[2020-10-12 08:14:13 : INFO] - Re_Smush_It_Task - Attachment ID : 871, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:13 : INFO] - 95 
+[2020-10-12 08:14:14 : INFO] - Re_Smush_It_Task - Attachment ID : 871, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:14 : INFO] - 95 
+[2020-10-12 08:14:16 : INFO] - Re_Smush_It_Task - Attachment ID : 871, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:16 : INFO] - 95 
+[2020-10-12 08:14:17 : INFO] - Re_Smush_It_Task - Attachment ID : 871, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:17 : INFO] - 95 
+[2020-10-12 08:14:19 : INFO] - Re_Smush_It_Task - Attachment ID : 871, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:19 : INFO] - 95 
+[2020-10-12 08:14:20 : INFO] - Successfully optimized the image - /data/wwwroot/www.cabledesign.com/wp-content/uploads/2020/09/en-ss-141739.jpg.The file was compressed from 182.57 KB to 169.72 KB saving 7.04 percent using WP-Optimize 
+[2020-10-12 08:14:20 : INFO] - Completed processing task with ID : 2, and type 'smush' 
+[2020-10-12 08:14:20 : INFO] - Set semaphore last lock (smush) time to 2020-10-12 08:14:20 
+[2020-10-12 08:14:20 : INFO] - Processing task with ID : 3, and type 'smush' 
+[2020-10-12 08:14:20 : INFO] - Re_Smush_It_Task - Attachment ID : 868, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:20 : INFO] - 95 
+[2020-10-12 08:14:22 : INFO] - Backing up the original image - 2020/09/en-130-180244-updraft-pre-smush-original.jpg 
+[2020-10-12 08:14:22 : INFO] - Re_Smush_It_Task - Attachment ID : 868, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:22 : INFO] - 95 
+[2020-10-12 08:14:23 : INFO] - Re_Smush_It_Task - Attachment ID : 868, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:23 : INFO] - 95 
+[2020-10-12 08:14:24 : INFO] - Re_Smush_It_Task - Attachment ID : 868, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:24 : INFO] - 95 
+[2020-10-12 08:14:26 : INFO] - Re_Smush_It_Task - Attachment ID : 868, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:26 : INFO] - 95 
+[2020-10-12 08:14:27 : INFO] - Successfully optimized the image - /data/wwwroot/www.cabledesign.com/wp-content/uploads/2020/09/en-130-180244.jpg.The file was compressed from 21.20 KB to 21.20 KB saving 0 percent using WP-Optimize 
+[2020-10-12 08:14:27 : INFO] - Completed processing task with ID : 3, and type 'smush' 
+[2020-10-12 08:14:27 : INFO] - Processing task with ID : 4, and type 'smush' 
+[2020-10-12 08:14:27 : INFO] - Re_Smush_It_Task - Attachment ID : 861, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:27 : INFO] - 95 
+[2020-10-12 08:14:29 : INFO] - Backing up the original image - 2020/09/en-147-181031-updraft-pre-smush-original.jpg 
+[2020-10-12 08:14:29 : INFO] - Re_Smush_It_Task - Attachment ID : 861, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:29 : INFO] - 95 
+[2020-10-12 08:14:31 : INFO] - Re_Smush_It_Task - Attachment ID : 861, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:31 : INFO] - 95 
+[2020-10-12 08:14:33 : INFO] - Re_Smush_It_Task - Attachment ID : 861, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:33 : INFO] - 95 
+[2020-10-12 08:14:34 : INFO] - Re_Smush_It_Task - Attachment ID : 861, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:34 : INFO] - 95 
+[2020-10-12 08:14:36 : INFO] - Re_Smush_It_Task - Attachment ID : 861, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:36 : INFO] - 95 
+[2020-10-12 08:14:37 : INFO] - Re_Smush_It_Task - Attachment ID : 861, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:37 : INFO] - 95 
+[2020-10-12 08:14:39 : INFO] - Re_Smush_It_Task - Attachment ID : 861, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:39 : INFO] - 95 
+[2020-10-12 08:14:41 : INFO] - Successfully optimized the image - /data/wwwroot/www.cabledesign.com/wp-content/uploads/2020/09/en-147-181031.jpg.The file was compressed from 711.33 KB to 346.34 KB saving 51.31 percent using WP-Optimize 
+[2020-10-12 08:14:41 : INFO] - Completed processing task with ID : 4, and type 'smush' 
+[2020-10-12 08:14:41 : INFO] - Set semaphore last lock (smush) time to 2020-10-12 08:14:41 
+[2020-10-12 08:14:41 : INFO] - Processing task with ID : 5, and type 'smush' 
+[2020-10-12 08:14:41 : INFO] - Re_Smush_It_Task - Attachment ID : 860, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:41 : INFO] - 95 
+[2020-10-12 08:14:43 : INFO] - Backing up the original image - 2020/09/en-129-180914-updraft-pre-smush-original.jpg 
+[2020-10-12 08:14:43 : INFO] - Re_Smush_It_Task - Attachment ID : 860, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:43 : INFO] - 95 
+[2020-10-12 08:14:45 : INFO] - Re_Smush_It_Task - Attachment ID : 860, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:45 : INFO] - 95 
+[2020-10-12 08:14:46 : INFO] - Re_Smush_It_Task - Attachment ID : 860, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:46 : INFO] - 95 
+[2020-10-12 08:14:48 : INFO] - Re_Smush_It_Task - Attachment ID : 860, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:48 : INFO] - 95 
+[2020-10-12 08:14:48 : INFO] - 
+ 
+[2020-10-12 08:14:48 : INFO] - Header for logs at time:  Mon, 12 Oct 2020 08:14:48 +0000 on https://www.cabledesign.com 
+[2020-10-12 08:14:48 : INFO] - WP: 5.5.1 
+[2020-10-12 08:14:48 : INFO] - PHP: 7.4.8 (fpm-fcgi, Linux iZrj9bfu19n37vyjbd6oqvZ 4.18.0-193.el8.x86_64 #1 SMP Fri May 8 10:59:10 UTC 2020 x86_64) 
+[2020-10-12 08:14:48 : INFO] - MySQL: 5.7.31 
+[2020-10-12 08:14:48 : INFO] - WPLANG: en_US 
+[2020-10-12 08:14:48 : INFO] - Server: nginx/1.18.0 
+[2020-10-12 08:14:48 : INFO] - Outbound connections: N 
+[2020-10-12 08:14:48 : INFO] - safe_mode: 0 
+[2020-10-12 08:14:48 : INFO] - max_execution_time: 600 
+[2020-10-12 08:14:48 : INFO] - memory_limit: 192M (used: 12.8M | 2M) 
+[2020-10-12 08:14:48 : INFO] - multisite: N 
+[2020-10-12 08:14:48 : INFO] - openssl: OpenSSL 1.1.1c FIPS  28 May 2019 
+[2020-10-12 08:14:48 : INFO] - A total of 235 tasks of type smush found and will be processed in this iteration 
+[2020-10-12 08:14:48 : INFO] - Semaphore lock (smush, wp_options) failed (line 131) 
+[2020-10-12 08:14:48 : INFO] - Failed to gain semaphore lock (smush) - another process is already processing the queue - aborting (if this is wrong - i.e. if the other process crashed without removing the lock, then another can be started after 1 minute 
+[2020-10-12 08:14:49 : INFO] - Re_Smush_It_Task - Attachment ID : 860, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:49 : INFO] - 95 
+[2020-10-12 08:14:51 : INFO] - Re_Smush_It_Task - Attachment ID : 860, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:51 : INFO] - 95 
+[2020-10-12 08:14:52 : INFO] - Successfully optimized the image - /data/wwwroot/www.cabledesign.com/wp-content/uploads/2020/09/en-129-180914.jpg.The file was compressed from 471.45 KB to 194.94 KB saving 58.65 percent using WP-Optimize 
+[2020-10-12 08:14:52 : INFO] - Completed processing task with ID : 5, and type 'smush' 
+[2020-10-12 08:14:52 : INFO] - Processing task with ID : 6, and type 'smush' 
+[2020-10-12 08:14:52 : INFO] - Re_Smush_It_Task - Attachment ID : 859, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:52 : INFO] - 95 
+[2020-10-12 08:14:54 : INFO] - Backing up the original image - 2020/09/en-128-180937jpg 
+[2020-10-12 08:14:54 : INFO] - Re_Smush_It_Task - Attachment ID : 859, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:54 : INFO] - 100 
+[2020-10-12 08:14:56 : INFO] - Re_Smush_It_Task - Attachment ID : 859, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:56 : INFO] - 100 
+[2020-10-12 08:14:57 : INFO] - Re_Smush_It_Task - Attachment ID : 859, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:57 : INFO] - 100 
+[2020-10-12 08:14:59 : INFO] - Re_Smush_It_Task - Attachment ID : 859, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:14:59 : INFO] - 100 
+[2020-10-12 08:15:00 : INFO] - Re_Smush_It_Task - Attachment ID : 859, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:15:00 : INFO] - 100 
+[2020-10-12 08:15:02 : INFO] - Re_Smush_It_Task - Attachment ID : 859, Started on : October 12, 2020 08:13:48 
+[2020-10-12 08:15:02 : INFO] - 100 
+[2020-10-12 08:15:03 : INFO] - Successfully optimized the image - .The file was compressed to 0 bytes using WP-Optimize 
+[2020-10-12 08:15:03 : INFO] - Completed processing task with ID : 6, and type 'smush' 
+[2020-10-12 08:15:03 : INFO] - Set semaphore last lock (smush) time to 2020-10-12 08:15:03 
+[2020-10-12 08:15:03 : INFO] - The task with id : 7, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 8, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 9, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 10, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 11, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 12, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 13, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 14, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 15, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 16, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 17, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 18, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 19, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 20, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 21, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 22, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 23, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 24, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 25, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 26, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 27, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 28, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 29, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 30, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 31, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 32, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 33, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 34, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 35, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 36, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 37, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 38, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 39, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 40, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 41, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 42, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 43, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 44, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 45, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 46, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 47, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 48, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 49, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 50, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 51, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 52, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 53, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 54, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 55, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 56, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 57, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 58, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 59, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 60, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 61, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 62, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 63, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 64, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 65, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 66, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 67, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 68, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 69, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 70, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 71, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 72, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 73, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 74, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 75, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 76, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 77, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 78, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 79, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 80, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 81, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 82, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 83, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 84, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 85, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 86, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 87, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 88, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 89, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 90, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 91, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 92, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 93, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 94, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 95, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 96, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 97, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 98, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 99, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 100, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 101, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 102, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 103, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 104, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 105, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 106, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 107, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 108, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 109, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 110, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 111, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 112, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 113, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 114, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 115, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 116, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 117, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 118, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 119, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 120, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 121, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 122, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 123, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 124, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 125, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 126, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 127, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 128, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 129, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 130, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 131, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 132, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 133, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 134, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 135, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 136, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 137, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 138, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 139, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 140, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 141, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 142, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 143, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 144, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 145, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 146, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 147, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 148, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 149, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 150, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 151, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 152, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 153, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 154, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 155, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 156, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 157, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 158, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 159, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 160, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 161, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 162, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 163, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 164, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 165, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 166, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 167, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 168, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 169, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 170, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 171, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 172, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 173, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 174, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 175, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 176, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 177, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 178, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 179, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 180, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 181, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 182, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 183, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 184, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 185, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 186, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 187, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 188, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 189, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 190, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 191, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 192, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 193, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 194, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 195, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 196, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 197, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 198, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 199, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 200, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 201, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 202, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 203, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 204, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 205, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 206, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 207, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 208, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 209, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 210, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 211, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 212, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 213, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 214, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 215, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 216, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 217, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 218, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 219, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 220, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 221, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 222, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 223, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 224, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 225, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 226, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 227, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 228, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 229, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 230, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 231, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 232, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 233, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 234, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 235, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 236, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 237, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 238, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - The task with id : 239, and type 'smush' seems to have been deleted from the database. 
+[2020-10-12 08:15:03 : INFO] - Decremented the semaphore (smush) by 1 
+[2020-10-12 08:15:03 : INFO] - Semaphore (smush) unlocked 
+[2020-10-12 08:15:03 : INFO] - Successfully processed the queue (smush). 239 tasks were processed out of 239. 
+[2020-10-12 08:15:03 : INFO] - Semaphore (smush, wp_options) was successfully cleaned up 
+[2020-10-12 08:15:03 : INFO] - Cleaning up tasks of type (smush). A total of 5 tasks will be deleted. 

@@ -1,0 +1,422 @@
+0000.006 () Opened log file at time: Sat, 02 Aug 2025 02:01:39 +0000 on https://www.wire-machines.com
+0000.007 () UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.25.6 WP: 6.8.2 PHP: 8.3.22 (fpm-fcgi, Linux ip-172-26-10-136 6.8.0-1029-aws #31-Ubuntu SMP Wed Apr 23 18:42:41 UTC 2025 x86_64) MySQL: 10.11.10-MariaDB-log (max packet size=1073741824) WPLANG: en_US Server: nginx/1.24.0 safe_mode: 0 max_execution_time: 900 memory_limit: 256M (used: 39.9M | 42.5M) multisite: N openssl: OpenSSL 1.1.1o  3 May 2022 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.007 () Free space on disk containing Updraft's temporary directory: 69833.7 MB
+0000.050 () Restore setup, now closing connection and starting restore over AJAX.
+0000.004 () Opened log file at time: Sat, 02 Aug 2025 02:01:42 +0000 on https://www.wire-machines.com
+0000.004 () UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.25.6 WP: 6.8.2 PHP: 8.3.22 (fpm-fcgi, Linux ip-172-26-10-136 6.8.0-1029-aws #31-Ubuntu SMP Wed Apr 23 18:42:41 UTC 2025 x86_64) MySQL: 10.11.10-MariaDB-log (max packet size=1073741824) WPLANG: en_US Server: nginx/1.24.0 safe_mode: 0 max_execution_time: 900 memory_limit: 256M (used: 36.3M | 38.5M) multisite: N openssl: OpenSSL 1.1.1o  3 May 2022 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.004 () Free space on disk containing Updraft's temporary directory: 69833.7 MB
+0000.034 () Ensuring WP_Filesystem is setup for a restore
+0000.035 () WP_Filesystem is setup and ready for a restore
+0000.039 () Restore job started. Entities to restore: plugins, themes, uploads, others, db. Restore options: {"include_unspecified_tables":false,"tables_to_restore":["wp_options","wp_users","wp_usermeta","wp_actionscheduler_actions","wp_actionscheduler_claims","wp_actionscheduler_groups","wp_actionscheduler_logs","wp_commentmeta","wp_comments","wp_links","wp_postmeta","wp_posts","wp_term_relationships","wp_term_taxonomy","wp_termmeta","wp_terms","wp_wc_category_lookup","wp_wc_product_meta_lookup","wp_wc_reserved_stock","wp_wc_tax_rate_classes","wp_woocommerce_order_itemmeta","wp_woocommerce_payment_tokenmeta","wp_e_submissions","wp_e_submissions_actions_log","wp_e_submissions_values","wp_ms_snippets","wp_smush_dir_images","wp_snippets","wp_tm_taskmeta","wp_tm_tasks","wp_wc_admin_note_actions","wp_wc_admin_notes","wp_wc_customer_lookup","wp_wc_download_log","wp_wc_order_coupon_lookup","wp_wc_order_product_lookup","wp_wc_order_stats","wp_wc_order_tax_lookup","wp_wc_webhooks","wp_woocommerce_api_keys","wp_woocommerce_attribute_taxonomies","wp_woocommerce_downloadable_product_permissions","wp_woocommerce_log","wp_woocommerce_order_items","wp_woocommerce_payment_tokens","wp_woocommerce_sessions","wp_woocommerce_shipping_zone_locations","wp_woocommerce_shipping_zone_methods","wp_woocommerce_shipping_zones","wp_woocommerce_tax_rate_locations","wp_woocommerce_tax_rates","wp_wpfm_backup","wp_yoast_indexable","wp_yoast_indexable_hierarchy","wp_yoast_migrations","wp_yoast_primary_term","wp_yoast_prominent_words","wp_yoast_seo_links"],"tables_to_skip":[],"updraft_encryptionphrase":"","updraft_restorer_wpcore_includewpconfig":false,"updraft_incremental_restore_point":-1}
+0000.040 () PHP event: code E_WARNING: mkdir(): File exists (line 558, wp-admin/includes/class-wp-filesystem-direct.php)
+0000.050 () Entity: db
+0000.050 () restore_backup(backup_file=backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-db.gz, type=db, info=a:0:{}, last_one=)
+0000.050 () Unpacking backup... (backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-db.gz, 4 Mb)
+0000.051 () PHP event: code E_WARNING: mkdir(): File exists (line 558, wp-admin/includes/class-wp-filesystem-direct.php)
+0000.055 () Database successfully unpacked
+0000.055 () Restoring the database (on a large site this can take a long time - if it times out (which can happen if your web hosting company has configured your hosting to limit resources) then you should use a different method, such as phpMyAdmin)...
+0000.055 () Using direct MySQL access; value of use_mysqli is: 1
+0000.056 () SQL compatibility mode is: NO_AUTO_VALUE_ON_ZERO,NO_ENGINE_SUBSTITUTION
+0000.082 () Max packet size: 1024 MB
+0000.082 () Entering maintenance mode
+0000.082 () Enabling Maintenance mode&#8230;
+0000.092 () Backup created by: 1.22.3
+0000.092 () Backup of: https://www.wire-machines.com
+0000.093 () Content URL: https://www.wire-machines.com/wp-content
+0000.093 () Uploads URL: https://www.wire-machines.com/wp-content/uploads
+0000.093 () Old table prefix: wp_
+0000.093 () Old ABSPATH: /data/wwwroot/www.wire-machines.com/
+0000.094 () Site information: multisite=0
+0000.094 () Site information: sql_mode=NO_ZERO_IN_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION
+0000.096 () New table prefix: cr_
+0000.103 () Processing table (InnoDB): wp_options - will restore as: cr_options
+0000.392 () Atomic restore: dropping original table (wp_36d045_options)
+0000.396 () Atomic restore: renaming new table (cr_options) to final table name (wp_36d045_options)
+0000.400 () Restoring prior UD configuration (table: wp_36d045_options; keys: 4)
+0000.422 () Table prefix has changed: changing options table field(s) accordingly (options)
+0000.423 () Options table fields changed OK
+0000.432 () Search and replacing table: wp_36d045_options: rows: 2608
+0000.563 () Incomplete object detected in database: Elementor\Core\Logger\Items\PHP; Search and replace will be skipped for these entries
+0000.571 () PHP event: code E_WARNING: unserialize(): Error at offset 549 of 660 bytes (line 18, wp-content/plugins/updraftplus/vendor/brumann/polyfill-unserialize/src/Unserialize.php)
+0000.577 () Incomplete object detected in database: stdClass; Search and replace will be skipped for these entries
+0000.695 () Incomplete object detected in database: Requests_Utility_CaseInsensitiveDictionary; Search and replace will be skipped for these entries
+0000.698 () Incomplete object detected in database: WP_HTTP_Requests_Response; Search and replace will be skipped for these entries
+0000.720 () Processing table (InnoDB): wp_users - will restore as: cr_users
+0000.740 () Atomic restore: dropping original table (wp_36d045_users)
+0000.744 () Atomic restore: renaming new table (cr_users) to final table name (wp_36d045_users)
+0000.750 () Search and replacing table: wp_36d045_users: rows: 2
+0000.750 () Processing table (InnoDB): wp_usermeta - will restore as: cr_usermeta
+0000.766 () Atomic restore: dropping original table (wp_36d045_usermeta)
+0000.769 () Atomic restore: renaming new table (cr_usermeta) to final table name (wp_36d045_usermeta)
+0000.774 () Table prefix has changed: changing usermeta table field(s) accordingly
+0000.776 () Usermeta table fields changed OK
+0000.777 () Search and replacing table: wp_36d045_usermeta: rows: 75
+0000.779 () Incomplete object detected in database: WP_User; Search and replace will be skipped for these entries
+0000.779 () Processing table (InnoDB): wp_actionscheduler_actions - will restore as: cr_actionscheduler_actions
+0000.798 () Atomic restore: dropping original table (wp_36d045_actionscheduler_actions)
+0000.800 () Atomic restore: renaming new table (cr_actionscheduler_actions) to final table name (wp_36d045_actionscheduler_actions)
+0000.806 () Search and replacing table: wp_36d045_actionscheduler_actions: rows: 0
+0000.806 () Processing table (InnoDB): wp_actionscheduler_claims - will restore as: cr_actionscheduler_claims
+0000.818 () Atomic restore: dropping original table (wp_36d045_actionscheduler_claims)
+0000.820 () Atomic restore: renaming new table (cr_actionscheduler_claims) to final table name (wp_36d045_actionscheduler_claims)
+0000.826 () Search and replacing table: wp_36d045_actionscheduler_claims: rows: 0
+0000.826 () Processing table (InnoDB): wp_actionscheduler_groups - will restore as: cr_actionscheduler_groups
+0000.839 () Atomic restore: dropping original table (wp_36d045_actionscheduler_groups)
+0000.841 () Atomic restore: renaming new table (cr_actionscheduler_groups) to final table name (wp_36d045_actionscheduler_groups)
+0000.847 () Search and replacing table: wp_36d045_actionscheduler_groups: rows: 4
+0000.847 () Processing table (InnoDB): wp_actionscheduler_logs - will restore as: cr_actionscheduler_logs
+0000.861 () Atomic restore: dropping original table (wp_36d045_actionscheduler_logs)
+0000.864 () Atomic restore: renaming new table (cr_actionscheduler_logs) to final table name (wp_36d045_actionscheduler_logs)
+0000.871 () Search and replacing table: wp_36d045_actionscheduler_logs: rows: 0
+0000.871 () Processing table (InnoDB): wp_commentmeta - will restore as: cr_commentmeta
+0000.883 () Atomic restore: dropping original table (wp_36d045_commentmeta)
+0000.887 () Atomic restore: renaming new table (cr_commentmeta) to final table name (wp_36d045_commentmeta)
+0000.893 () Search and replacing table: wp_36d045_commentmeta: rows: 0
+0000.893 () Processing table (InnoDB): wp_comments - will restore as: cr_comments
+0000.910 () Atomic restore: dropping original table (wp_36d045_comments)
+0000.914 () Atomic restore: renaming new table (cr_comments) to final table name (wp_36d045_comments)
+0000.921 () Search and replacing table: wp_36d045_comments: rows: 0
+0000.922 () Processing table (InnoDB): wp_links - will restore as: cr_links
+0000.933 () Atomic restore: dropping original table (wp_36d045_links)
+0000.936 () Atomic restore: renaming new table (cr_links) to final table name (wp_36d045_links)
+0000.942 () Search and replacing table: wp_36d045_links: rows: 0
+0000.943 () Processing table (InnoDB): wp_postmeta - will restore as: cr_postmeta
+0001.379 () Database queries processed: 50 in 1.32 seconds
+0001.392 () Atomic restore: dropping original table (wp_36d045_postmeta)
+0001.396 () Atomic restore: renaming new table (cr_postmeta) to final table name (wp_36d045_postmeta)
+0001.404 () Search and replacing table: wp_36d045_postmeta: rows: 10019
+0001.571 () Searching and replacing reached row: 5000
+0002.289 () Searching and replacing reached row: 10000
+0002.306 () Processing table (InnoDB): wp_posts - will restore as: cr_posts
+0002.480 () Atomic restore: dropping original table (wp_36d045_posts)
+0002.484 () Atomic restore: renaming new table (cr_posts) to final table name (wp_36d045_posts)
+0002.490 () Skipping search/replace on GUID column in posts table
+0002.491 () Search and replacing table: wp_36d045_posts: rows: 1137
+0002.560 () Processing table (InnoDB): wp_term_relationships - will restore as: cr_term_relationships
+0002.577 () Atomic restore: dropping original table (wp_36d045_term_relationships)
+0002.581 () Atomic restore: renaming new table (cr_term_relationships) to final table name (wp_36d045_term_relationships)
+0002.587 () Search and replacing table: wp_36d045_term_relationships: rows: 398
+0002.597 () Processing table (InnoDB): wp_term_taxonomy - will restore as: cr_term_taxonomy
+0002.611 () Atomic restore: dropping original table (wp_36d045_term_taxonomy)
+0002.615 () Atomic restore: renaming new table (cr_term_taxonomy) to final table name (wp_36d045_term_taxonomy)
+0002.620 () Search and replacing table: wp_36d045_term_taxonomy: rows: 42
+0002.622 () Processing table (InnoDB): wp_termmeta - will restore as: cr_termmeta
+0002.636 () Atomic restore: dropping original table (wp_36d045_termmeta)
+0002.640 () Atomic restore: renaming new table (cr_termmeta) to final table name (wp_36d045_termmeta)
+0002.646 () Search and replacing table: wp_36d045_termmeta: rows: 68
+0002.647 () Processing table (InnoDB): wp_terms - will restore as: cr_terms
+0002.663 () Atomic restore: dropping original table (wp_36d045_terms)
+0002.667 () Atomic restore: renaming new table (cr_terms) to final table name (wp_36d045_terms)
+0002.672 () Search and replacing table: wp_36d045_terms: rows: 42
+0002.674 () Processing table (InnoDB): wp_wc_category_lookup - will restore as: cr_wc_category_lookup
+0002.685 () Atomic restore: dropping original table (wp_36d045_wc_category_lookup)
+0002.687 () Atomic restore: renaming new table (cr_wc_category_lookup) to final table name (wp_36d045_wc_category_lookup)
+0002.692 () Search and replacing table: wp_36d045_wc_category_lookup: rows: 24
+0002.693 () Processing table (InnoDB): wp_wc_product_meta_lookup - will restore as: cr_wc_product_meta_lookup
+0002.715 () Atomic restore: dropping original table (wp_36d045_wc_product_meta_lookup)
+0002.718 () Atomic restore: renaming new table (cr_wc_product_meta_lookup) to final table name (wp_36d045_wc_product_meta_lookup)
+0002.723 () Search and replacing table: wp_36d045_wc_product_meta_lookup: rows: 177
+0002.731 () Processing table (InnoDB): wp_wc_reserved_stock - will restore as: cr_wc_reserved_stock
+0002.741 () Atomic restore: dropping original table (wp_36d045_wc_reserved_stock)
+0002.744 () Atomic restore: renaming new table (cr_wc_reserved_stock) to final table name (wp_36d045_wc_reserved_stock)
+0002.750 () Search and replacing table: wp_36d045_wc_reserved_stock: rows: 0
+0002.750 () Processing table (InnoDB): wp_wc_tax_rate_classes - will restore as: cr_wc_tax_rate_classes
+0002.763 () Atomic restore: dropping original table (wp_36d045_wc_tax_rate_classes)
+0002.767 () Atomic restore: renaming new table (cr_wc_tax_rate_classes) to final table name (wp_36d045_wc_tax_rate_classes)
+0002.771 () Search and replacing table: wp_36d045_wc_tax_rate_classes: rows: 2
+0002.772 () Processing table (InnoDB): wp_woocommerce_order_itemmeta - will restore as: cr_woocommerce_order_itemmeta
+0002.792 () Atomic restore: dropping original table (wp_36d045_woocommerce_order_itemmeta)
+0002.798 () Atomic restore: renaming new table (cr_woocommerce_order_itemmeta) to final table name (wp_36d045_woocommerce_order_itemmeta)
+0002.808 () Search and replacing table: wp_36d045_woocommerce_order_itemmeta: rows: 0
+0002.808 () Processing table (InnoDB): wp_woocommerce_payment_tokenmeta - will restore as: cr_woocommerce_payment_tokenmeta
+0002.837 () Atomic restore: dropping original table (wp_36d045_woocommerce_payment_tokenmeta)
+0002.843 () Atomic restore: renaming new table (cr_woocommerce_payment_tokenmeta) to final table name (wp_36d045_woocommerce_payment_tokenmeta)
+0002.854 () Search and replacing table: wp_36d045_woocommerce_payment_tokenmeta: rows: 0
+0002.854 () Processing table (InnoDB): wp_e_submissions - will restore as: cr_e_submissions
+0003.546 () Atomic restore: dropping original table (wp_36d045_e_submissions)
+0003.553 () Atomic restore: renaming new table (cr_e_submissions) to final table name (wp_36d045_e_submissions)
+0003.571 () Search and replacing table: wp_36d045_e_submissions: rows: 7184
+0003.883 () Searching and replacing reached row: 5000
+0004.023 () Processing table (InnoDB): wp_e_submissions_actions_log - will restore as: cr_e_submissions_actions_log
+0004.182 () Database queries processed: 100 in 4.12 seconds
+0004.410 () Atomic restore: dropping original table (wp_36d045_e_submissions_actions_log)
+0004.416 () Atomic restore: renaming new table (cr_e_submissions_actions_log) to final table name (wp_36d045_e_submissions_actions_log)
+0004.428 () Search and replacing table: wp_36d045_e_submissions_actions_log: rows: 7184
+0004.593 () Searching and replacing reached row: 5000
+0004.667 () Processing table (InnoDB): wp_e_submissions_values - will restore as: cr_e_submissions_values
+0005.975 () Atomic restore: dropping original table (wp_36d045_e_submissions_values)
+0005.982 () Atomic restore: renaming new table (cr_e_submissions_values) to final table name (wp_36d045_e_submissions_values)
+0006.000 () Search and replacing table: wp_36d045_e_submissions_values: rows: 35920
+0006.093 () Searching and replacing reached row: 5000
+0006.189 () Searching and replacing reached row: 10000
+0006.288 () Searching and replacing reached row: 15000
+0006.402 () Searching and replacing reached row: 20000
+0006.505 () Searching and replacing reached row: 25000
+0006.610 () Searching and replacing reached row: 30000
+0006.716 () Searching and replacing reached row: 35000
+0006.749 () Processing table (InnoDB): wp_ms_snippets - will restore as: cr_ms_snippets
+0006.772 () Atomic restore: dropping original table (wp_36d045_ms_snippets)
+0006.778 () Atomic restore: renaming new table (cr_ms_snippets) to final table name (wp_36d045_ms_snippets)
+0006.789 () Search and replacing table: wp_36d045_ms_snippets: rows: 0
+0006.789 () Processing table (InnoDB): wp_smush_dir_images - will restore as: cr_smush_dir_images
+0006.819 () Atomic restore: dropping original table (wp_36d045_smush_dir_images)
+0006.826 () Atomic restore: renaming new table (cr_smush_dir_images) to final table name (wp_36d045_smush_dir_images)
+0006.838 () Search and replacing table: wp_36d045_smush_dir_images: rows: 0
+0006.838 () Processing table (InnoDB): wp_snippets - will restore as: cr_snippets
+0006.865 () Atomic restore: dropping original table (wp_36d045_snippets)
+0006.871 () Atomic restore: renaming new table (cr_snippets) to final table name (wp_36d045_snippets)
+0006.883 () Search and replacing table: wp_36d045_snippets: rows: 5
+0006.884 () Processing table (InnoDB): wp_tm_taskmeta - will restore as: cr_tm_taskmeta
+0006.913 () Atomic restore: dropping original table (wp_36d045_tm_taskmeta)
+0006.919 () Atomic restore: renaming new table (cr_tm_taskmeta) to final table name (wp_36d045_tm_taskmeta)
+0006.930 () Search and replacing table: wp_36d045_tm_taskmeta: rows: 1
+0006.931 () Processing table (InnoDB): wp_tm_tasks - will restore as: cr_tm_tasks
+0006.957 () Atomic restore: dropping original table (wp_36d045_tm_tasks)
+0006.963 () Atomic restore: renaming new table (cr_tm_tasks) to final table name (wp_36d045_tm_tasks)
+0006.975 () Search and replacing table: wp_36d045_tm_tasks: rows: 0
+0006.975 () Processing table (InnoDB): wp_wc_admin_note_actions - will restore as: cr_wc_admin_note_actions
+0007.018 () Atomic restore: dropping original table (wp_36d045_wc_admin_note_actions)
+0007.024 () Atomic restore: renaming new table (cr_wc_admin_note_actions) to final table name (wp_36d045_wc_admin_note_actions)
+0007.035 () Search and replacing table: wp_36d045_wc_admin_note_actions: rows: 240
+0007.043 () Processing table (InnoDB): wp_wc_admin_notes - will restore as: cr_wc_admin_notes
+0007.091 () Atomic restore: dropping original table (wp_36d045_wc_admin_notes)
+0007.101 () Atomic restore: renaming new table (cr_wc_admin_notes) to final table name (wp_36d045_wc_admin_notes)
+0007.111 () Search and replacing table: wp_36d045_wc_admin_notes: rows: 200
+0007.374 () Processing table (InnoDB): wp_wc_customer_lookup - will restore as: cr_wc_customer_lookup
+0007.402 () Atomic restore: dropping original table (wp_36d045_wc_customer_lookup)
+0007.408 () Database queries processed: 150 in 7.35 seconds
+0007.409 () Atomic restore: renaming new table (cr_wc_customer_lookup) to final table name (wp_36d045_wc_customer_lookup)
+0007.420 () Search and replacing table: wp_36d045_wc_customer_lookup: rows: 0
+0007.426 () Processing table (InnoDB): wp_wc_download_log - will restore as: wp_36d045_wc_download_log
+0007.454 () Search and replacing table: wp_36d045_wc_download_log: rows: 0
+0007.454 () Processing table (InnoDB): wp_wc_order_coupon_lookup - will restore as: cr_wc_order_coupon_lookup
+0007.482 () Atomic restore: dropping original table (wp_36d045_wc_order_coupon_lookup)
+0007.488 () Atomic restore: renaming new table (cr_wc_order_coupon_lookup) to final table name (wp_36d045_wc_order_coupon_lookup)
+0007.499 () Search and replacing table: wp_36d045_wc_order_coupon_lookup: rows: 0
+0007.499 () Processing table (InnoDB): wp_wc_order_product_lookup - will restore as: cr_wc_order_product_lookup
+0007.533 () Atomic restore: dropping original table (wp_36d045_wc_order_product_lookup)
+0007.540 () Atomic restore: renaming new table (cr_wc_order_product_lookup) to final table name (wp_36d045_wc_order_product_lookup)
+0007.551 () Search and replacing table: wp_36d045_wc_order_product_lookup: rows: 0
+0007.551 () Processing table (InnoDB): wp_wc_order_stats - will restore as: cr_wc_order_stats
+0007.581 () Atomic restore: dropping original table (wp_36d045_wc_order_stats)
+0007.588 () Atomic restore: renaming new table (cr_wc_order_stats) to final table name (wp_36d045_wc_order_stats)
+0007.599 () Search and replacing table: wp_36d045_wc_order_stats: rows: 0
+0007.599 () Processing table (InnoDB): wp_wc_order_tax_lookup - will restore as: cr_wc_order_tax_lookup
+0007.627 () Atomic restore: dropping original table (wp_36d045_wc_order_tax_lookup)
+0007.633 () Atomic restore: renaming new table (cr_wc_order_tax_lookup) to final table name (wp_36d045_wc_order_tax_lookup)
+0007.646 () Search and replacing table: wp_36d045_wc_order_tax_lookup: rows: 0
+0007.646 () Processing table (InnoDB): wp_wc_webhooks - will restore as: cr_wc_webhooks
+0007.671 () Atomic restore: dropping original table (wp_36d045_wc_webhooks)
+0007.678 () Atomic restore: renaming new table (cr_wc_webhooks) to final table name (wp_36d045_wc_webhooks)
+0007.689 () Search and replacing table: wp_36d045_wc_webhooks: rows: 0
+0007.689 () Processing table (InnoDB): wp_woocommerce_api_keys - will restore as: cr_woocommerce_api_keys
+0007.716 () Atomic restore: dropping original table (wp_36d045_woocommerce_api_keys)
+0007.723 () Atomic restore: renaming new table (cr_woocommerce_api_keys) to final table name (wp_36d045_woocommerce_api_keys)
+0007.734 () Search and replacing table: wp_36d045_woocommerce_api_keys: rows: 0
+0007.734 () Processing table (InnoDB): wp_woocommerce_attribute_taxonomies - will restore as: cr_woocommerce_attribute_taxonomies
+0007.762 () Atomic restore: dropping original table (wp_36d045_woocommerce_attribute_taxonomies)
+0007.769 () Atomic restore: renaming new table (cr_woocommerce_attribute_taxonomies) to final table name (wp_36d045_woocommerce_attribute_taxonomies)
+0007.780 () Search and replacing table: wp_36d045_woocommerce_attribute_taxonomies: rows: 0
+0007.780 () Processing table (InnoDB): wp_woocommerce_downloadable_product_permissions - will restore as: cr_woocommerce_downloadable_product_permissions
+0007.812 () Atomic restore: dropping original table (wp_36d045_woocommerce_downloadable_product_permissions)
+0007.818 () Atomic restore: renaming new table (cr_woocommerce_downloadable_product_permissions) to final table name (wp_36d045_woocommerce_downloadable_product_permissions)
+0007.831 () Search and replacing table: wp_36d045_woocommerce_downloadable_product_permissions: rows: 0
+0007.831 () Processing table (InnoDB): wp_woocommerce_log - will restore as: cr_woocommerce_log
+0007.854 () Atomic restore: dropping original table (wp_36d045_woocommerce_log)
+0007.861 () Atomic restore: renaming new table (cr_woocommerce_log) to final table name (wp_36d045_woocommerce_log)
+0007.877 () Search and replacing table: wp_36d045_woocommerce_log: rows: 0
+0007.877 () Processing table (InnoDB): wp_woocommerce_order_items - will restore as: cr_woocommerce_order_items
+0007.905 () Atomic restore: dropping original table (wp_36d045_woocommerce_order_items)
+0007.921 () Atomic restore: renaming new table (cr_woocommerce_order_items) to final table name (wp_36d045_woocommerce_order_items)
+0007.933 () Search and replacing table: wp_36d045_woocommerce_order_items: rows: 0
+0007.933 () Processing table (InnoDB): wp_woocommerce_payment_tokens - will restore as: cr_woocommerce_payment_tokens
+0007.960 () Atomic restore: dropping original table (wp_36d045_woocommerce_payment_tokens)
+0007.966 () Atomic restore: renaming new table (cr_woocommerce_payment_tokens) to final table name (wp_36d045_woocommerce_payment_tokens)
+0007.977 () Search and replacing table: wp_36d045_woocommerce_payment_tokens: rows: 0
+0007.977 () Processing table (InnoDB): wp_woocommerce_sessions - will restore as: cr_woocommerce_sessions
+0008.009 () Atomic restore: dropping original table (wp_36d045_woocommerce_sessions)
+0008.015 () Atomic restore: renaming new table (cr_woocommerce_sessions) to final table name (wp_36d045_woocommerce_sessions)
+0008.027 () Search and replacing table: wp_36d045_woocommerce_sessions: rows: 1
+0008.027 () Processing table (InnoDB): wp_woocommerce_shipping_zone_locations - will restore as: cr_woocommerce_shipping_zone_locations
+0008.054 () Atomic restore: dropping original table (wp_36d045_woocommerce_shipping_zone_locations)
+0008.060 () Atomic restore: renaming new table (cr_woocommerce_shipping_zone_locations) to final table name (wp_36d045_woocommerce_shipping_zone_locations)
+0008.071 () Search and replacing table: wp_36d045_woocommerce_shipping_zone_locations: rows: 0
+0008.072 () Processing table (InnoDB): wp_woocommerce_shipping_zone_methods - will restore as: cr_woocommerce_shipping_zone_methods
+0008.095 () Atomic restore: dropping original table (wp_36d045_woocommerce_shipping_zone_methods)
+0008.102 () Atomic restore: renaming new table (cr_woocommerce_shipping_zone_methods) to final table name (wp_36d045_woocommerce_shipping_zone_methods)
+0008.113 () Search and replacing table: wp_36d045_woocommerce_shipping_zone_methods: rows: 0
+0008.113 () Processing table (InnoDB): wp_woocommerce_shipping_zones - will restore as: cr_woocommerce_shipping_zones
+0008.135 () Atomic restore: dropping original table (wp_36d045_woocommerce_shipping_zones)
+0008.141 () Atomic restore: renaming new table (cr_woocommerce_shipping_zones) to final table name (wp_36d045_woocommerce_shipping_zones)
+0008.152 () Search and replacing table: wp_36d045_woocommerce_shipping_zones: rows: 0
+0008.152 () Processing table (InnoDB): wp_woocommerce_tax_rate_locations - will restore as: cr_woocommerce_tax_rate_locations
+0008.180 () Atomic restore: dropping original table (wp_36d045_woocommerce_tax_rate_locations)
+0008.186 () Atomic restore: renaming new table (cr_woocommerce_tax_rate_locations) to final table name (wp_36d045_woocommerce_tax_rate_locations)
+0008.198 () Search and replacing table: wp_36d045_woocommerce_tax_rate_locations: rows: 0
+0008.198 () Processing table (InnoDB): wp_woocommerce_tax_rates - will restore as: cr_woocommerce_tax_rates
+0008.230 () Atomic restore: dropping original table (wp_36d045_woocommerce_tax_rates)
+0008.236 () Atomic restore: renaming new table (cr_woocommerce_tax_rates) to final table name (wp_36d045_woocommerce_tax_rates)
+0008.247 () Search and replacing table: wp_36d045_woocommerce_tax_rates: rows: 0
+0008.247 () Processing table (InnoDB): wp_wpfm_backup - will restore as: cr_wpfm_backup
+0008.271 () Atomic restore: dropping original table (wp_36d045_wpfm_backup)
+0008.278 () Atomic restore: renaming new table (cr_wpfm_backup) to final table name (wp_36d045_wpfm_backup)
+0008.289 () Search and replacing table: wp_36d045_wpfm_backup: rows: 0
+0008.289 () Processing table (InnoDB): wp_yoast_indexable - will restore as: cr_yoast_indexable
+0008.446 () Atomic restore: dropping original table (wp_36d045_yoast_indexable)
+0008.452 () Atomic restore: renaming new table (cr_yoast_indexable) to final table name (wp_36d045_yoast_indexable)
+0008.464 () Search and replacing table: wp_36d045_yoast_indexable: rows: 725
+0009.391 () Processing table (InnoDB): wp_yoast_indexable_hierarchy - will restore as: cr_yoast_indexable_hierarchy
+0009.432 () Atomic restore: dropping original table (wp_36d045_yoast_indexable_hierarchy)
+0009.438 () Atomic restore: renaming new table (cr_yoast_indexable_hierarchy) to final table name (wp_36d045_yoast_indexable_hierarchy)
+0009.450 () Search and replacing table: wp_36d045_yoast_indexable_hierarchy: rows: 453
+0009.461 () Processing table (InnoDB): wp_yoast_migrations - will restore as: cr_yoast_migrations
+0009.492 () Atomic restore: dropping original table (wp_36d045_yoast_migrations)
+0009.498 () Atomic restore: renaming new table (cr_yoast_migrations) to final table name (wp_36d045_yoast_migrations)
+0009.509 () Search and replacing table: wp_36d045_yoast_migrations: rows: 22
+0009.510 () Processing table (InnoDB): wp_yoast_primary_term - will restore as: cr_yoast_primary_term
+0009.534 () Database queries processed: 200 in 9.48 seconds
+0009.546 () Atomic restore: dropping original table (wp_36d045_yoast_primary_term)
+0009.552 () Atomic restore: renaming new table (cr_yoast_primary_term) to final table name (wp_36d045_yoast_primary_term)
+0009.565 () Search and replacing table: wp_36d045_yoast_primary_term: rows: 174
+0009.570 () Processing table (InnoDB): wp_yoast_prominent_words - will restore as: cr_yoast_prominent_words
+0009.718 () Atomic restore: dropping original table (wp_36d045_yoast_prominent_words)
+0009.724 () Atomic restore: renaming new table (cr_yoast_prominent_words) to final table name (wp_36d045_yoast_prominent_words)
+0009.738 () Search and replacing table: wp_36d045_yoast_prominent_words: rows: 4315
+0009.815 () Processing table (InnoDB): wp_yoast_seo_links - will restore as: cr_yoast_seo_links
+0009.970 () UpdraftVault: this site has not been connected - check your settings
+0010.051 () Amazon S3: Set region (UpdraftPlus_S3): us-west-1
+0010.051 () Amazon S3: Set endpoint: s3-us-west-1.amazonaws.com
+0010.289 () Unlocking database and leaving maintenance mode
+0010.289 () Disabling Maintenance mode&#8230;
+0010.289 () Atomic restore: dropping original table (wp_36d045_yoast_seo_links)
+0010.296 () Atomic restore: renaming new table (cr_yoast_seo_links) to final table name (wp_36d045_yoast_seo_links)
+0010.315 () Search and replacing table: wp_36d045_yoast_seo_links: rows: 1617
+0010.396 () Finished: lines processed: 214 in 10.34 seconds
+0010.398 () Cleaning up rubbish...
+0010.399 () Begin search and replace (updraftplus_restored_db)
+0010.399 () [Database-replace-site-url] Database: search and replace site URL
+0010.399 () This option was not selected.
+0010.417 () Entity: plugins
+0010.417 () restore_backup(backup_file=backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-plugins.zip, type=plugins, info=a:3:{s:4:"path";s:53:"/www/wwwroot/www.wire-machines.com/wp-content/plugins";s:11:"description";s:7:"Plugins";s:20:"singular_description";s:6:"Plugin";}, last_one=)
+0010.418 () Unpacking backup... (backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-plugins.zip, 24.8 MB)
+0010.421 () Unzipping backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-plugins.zip to /www/wwwroot/www.wire-machines.com/wp-content/upgrade/dfa30e19/ using UpdraftPlus_ZipArchive, starting index 0
+0011.144 () Unzip progress: 2094 out of 9346 files (16.5 KB, plugins/tinymce-advanced/readme.txt)
+0011.791 () Unzip progress: 3095 out of 9346 files (13.2 MB, plugins/image-hover-effects-addon-for-elementor/assets/admin.css)
+0012.516 () Unzip progress: 4096 out of 9346 files (32 MB, plugins/woocommerce/includes/rest-api/Controllers/Version3/class-wc-rest-report-coupons-totals-controller.php)
+0013.049 () Unzip progress: 5097 out of 9346 files (35 MB, plugins/woocommerce/packages/woocommerce-blocks/assets/js/icons/library/arrow-back.js)
+0013.474 () Unzip progress: 6098 out of 9346 files (41.1 MB, plugins/woocommerce/packages/woocommerce-admin/vendor/composer/installers/src/Composer/Installers/FuelphpInstaller.php)
+0013.717 () Unzip progress: 7099 out of 9346 files (50.8 MB, plugins/woocommerce/templates/order/order-downloads.php)
+0013.938 () Unzip progress: 8100 out of 9346 files (61.5 MB, plugins/elementskit-lite/widgets/header-info/.htaccess)
+0014.185 () Unzip progress: 9101 out of 9346 files (77.3 MB, plugins/elementor-pro/core/app/modules/site-editor/data/endpoints/conditions-config.php)
+0014.255 () Unzip progress: 9346 out of 9346 files (82.6 MB, plugins/updraftplus/languages/updraftplus-ckb.po)
+0014.261 () Moving old data: filesystem method / updraft_dir is potentially possible
+0014.262 () Moving old data: can potentially use wp_filesystem method / -old
+0014.262 () Moving old data out of the way...
+0014.483 () Top-level entities being moved: index.php, akismet, hello.php, nginx-helper, updraftplus
+0014.484 () Moving unpacked backup into place...
+0015.703 () Top-level entities being moved: gtranslate, astra-sites, elementskit-lite, akismet, essential-addons-for-elementor-lite, classic-editor, image-hover-effects-addon-for-elementor, pdf-viewer-for-elementor, envato-elements, tinymce-advanced, wordpress-seo, woocommerce, premium-addons-for-elementor, wordpress-seo-premium, wpmudev-updates, header-footer-elementor, elementor-pro, elementor, wp-responsive-table, updraftplus, autoptimize
+0015.712 () Cleaning up rubbish...
+0015.718 () restore_backup(backup_file=backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-plugins2.zip, type=plugins, info=a:3:{s:4:"path";s:53:"/www/wwwroot/www.wire-machines.com/wp-content/plugins";s:11:"description";s:7:"Plugins";s:20:"singular_description";s:6:"Plugin";}, last_one=)
+0015.718 () Unpacking backup... (backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-plugins2.zip, 22.3 MB)
+0015.719 () Unzipping backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-plugins2.zip to /www/wwwroot/www.wire-machines.com/wp-content/upgrade/76574e0d/ using UpdraftPlus_ZipArchive, starting index 0
+0016.281 () Unzip progress: 1002 out of 5453 files (17.9 MB, plugins/updraftplus/vendor/guzzlehttp/psr7/src/.htaccess)
+0016.516 () Unzip progress: 2003 out of 5453 files (21.9 MB, plugins/wordpress-seo/admin/views/tabs/dashboard/dashboard.php)
+0016.756 () Unzip progress: 3004 out of 5453 files (32.9 MB, plugins/wordpress-seo/src/deprecated/frontend/schema/class-schema.php)
+0016.980 () Unzip progress: 4005 out of 5453 files (47 MB, plugins/wordpress-seo-premium/classes/redirect/.htaccess)
+0017.281 () Unzip progress: 5006 out of 5453 files (70.5 MB, plugins/envato-elements/src/js/react/components/Forms/InputWithButton.jsx)
+0017.387 () Unzip progress: 5453 out of 5453 files (75.7 MB, plugins/.htaccess)
+0017.393 () Moving unpacked backup into place...
+0018.370 () Top-level entities being moved: .htaccess, index.php, akismet, hello.php, essential-addons-for-elementor-lite, classic-editor, envato-elements, wordpress-seo, premium-addons-for-elementor, wordpress-seo-premium, elementor, wp-responsive-table, updraftplus
+0019.261 () Cleaning up rubbish...
+0019.278 () Entity: themes
+0019.278 () restore_backup(backup_file=backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-themes.zip, type=themes, info=a:3:{s:4:"path";s:52:"/www/wwwroot/www.wire-machines.com/wp-content/themes";s:11:"description";s:6:"Themes";s:20:"singular_description";s:5:"Theme";}, last_one=)
+0019.279 () Unpacking backup... (backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-themes.zip, 10.4 MB)
+0019.279 () Unzipping backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-themes.zip to /www/wwwroot/www.wire-machines.com/wp-content/upgrade/8c2655ee/ using UpdraftPlus_ZipArchive, starting index 0
+0019.526 () Unzip progress: 1002 out of 1761 files (11.1 MB, themes/astra/inc/builder/type/header/button/class-astra-header-button-component.php)
+0019.751 () Unzip progress: 1761 out of 1761 files (27.5 MB, themes/.htaccess)
+0019.754 () Moving old data: filesystem method / updraft_dir is potentially possible
+0019.755 () Moving old data: can potentially use wp_filesystem method / -old
+0019.755 () Moving old data out of the way...
+0019.797 () Top-level entities being moved: index.php, twentytwentyfive, twentytwentyfour, twentytwentythree
+0019.798 () Moving unpacked backup into place...
+0020.008 () Top-level entities being moved: twentytwentyone, .htaccess, index.php, astra, twentytwenty, twentynineteen, twentyseventeen
+0020.010 () Cleaning up rubbish...
+0020.020 () Entity: uploads
+0020.020 () restore_backup(backup_file=backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-uploads.zip, type=uploads, info=a:2:{s:4:"path";s:53:"/www/wwwroot/www.wire-machines.com/wp-content/uploads";s:11:"description";s:7:"Uploads";}, last_one=)
+0020.020 () Unpacking backup... (backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-uploads.zip, 25.3 MB)
+0020.021 () Unzipping backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-uploads.zip to /www/wwwroot/www.wire-machines.com/wp-content/upgrade/70704ce8/ using UpdraftPlus_ZipArchive, starting index 0
+0020.305 () Unzip progress: 1002 out of 1522 files (11.5 MB, uploads/2020/09/en_U14__________________-300x300.jpg)
+0020.426 () Unzip progress: 1522 out of 1522 files (25.6 MB, uploads/2020/09/en-5-104254-1.jpg)
+0020.430 () Moving old data: filesystem method / updraft_dir is potentially possible
+0020.430 () Moving old data: can potentially use wp_filesystem method / -old
+0020.430 () Moving old data out of the way...
+0020.432 () Moving unpacked backup into place...
+0020.620 () Cleaning up rubbish...
+0020.630 () restore_backup(backup_file=backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-uploads2.zip, type=uploads, info=a:2:{s:4:"path";s:53:"/www/wwwroot/www.wire-machines.com/wp-content/uploads";s:11:"description";s:7:"Uploads";}, last_one=)
+0020.630 () Unpacking backup... (backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-uploads2.zip, 33.1 MB)
+0020.631 () Unzipping backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-uploads2.zip to /www/wwwroot/www.wire-machines.com/wp-content/upgrade/47561bbf/ using UpdraftPlus_ZipArchive, starting index 0
+0020.895 () Unzip progress: 147 out of 147 files (41.8 MB, uploads/2020/09/Hooha-extruder-catalogue.pdf)
+0020.902 () Moving unpacked backup into place...
+0020.932 () Cleaning up rubbish...
+0020.939 () restore_backup(backup_file=backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-uploads3.zip, type=uploads, info=a:2:{s:4:"path";s:53:"/www/wwwroot/www.wire-machines.com/wp-content/uploads";s:11:"description";s:7:"Uploads";}, last_one=)
+0020.940 () Unpacking backup... (backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-uploads3.zip, 25.2 MB)
+0020.941 () Unzipping backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-uploads3.zip to /www/wwwroot/www.wire-machines.com/wp-content/upgrade/c6032d3b/ using UpdraftPlus_ZipArchive, starting index 0
+0021.081 () Unzip progress: 481 out of 481 files (25.1 MB, uploads/2020/10/double-twist-bunch-machine-b.jp_.jpg)
+0021.086 () Moving unpacked backup into place...
+0021.179 () Cleaning up rubbish...
+0021.187 () restore_backup(backup_file=backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-uploads4.zip, type=uploads, info=a:2:{s:4:"path";s:53:"/www/wwwroot/www.wire-machines.com/wp-content/uploads";s:11:"description";s:7:"Uploads";}, last_one=)
+0021.187 () Unpacking backup... (backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-uploads4.zip, 28.8 MB)
+0021.188 () Unzipping backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-uploads4.zip to /www/wwwroot/www.wire-machines.com/wp-content/upgrade/620bcf6c/ using UpdraftPlus_ZipArchive, starting index 0
+0021.311 () Unzip progress: 93 out of 93 files (28.8 MB, uploads/2020/10/interlock-steel-armoring-machine-p.jpg)
+0021.317 () Moving unpacked backup into place...
+0021.339 () Cleaning up rubbish...
+0021.347 () restore_backup(backup_file=backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-uploads5.zip, type=uploads, info=a:2:{s:4:"path";s:53:"/www/wwwroot/www.wire-machines.com/wp-content/uploads";s:11:"description";s:7:"Uploads";}, last_one=)
+0021.347 () Unpacking backup... (backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-uploads5.zip, 25.5 MB)
+0021.348 () Unzipping backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-uploads5.zip to /www/wwwroot/www.wire-machines.com/wp-content/upgrade/b2bb8d00/ using UpdraftPlus_ZipArchive, starting index 0
+0021.518 () Unzip progress: 219 out of 219 files (25.5 MB, uploads/2020/10/steel-tape-armoring-machine-d.jpg)
+0021.521 () Moving unpacked backup into place...
+0021.565 () Cleaning up rubbish...
+0021.569 () restore_backup(backup_file=backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-uploads6.zip, type=uploads, info=a:2:{s:4:"path";s:53:"/www/wwwroot/www.wire-machines.com/wp-content/uploads";s:11:"description";s:7:"Uploads";}, last_one=)
+0021.570 () Unpacking backup... (backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-uploads6.zip, 31.7 MB)
+0021.570 () Unzipping backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-uploads6.zip to /www/wwwroot/www.wire-machines.com/wp-content/upgrade/bdfd89c1/ using UpdraftPlus_ZipArchive, starting index 0
+0021.713 () Unzip progress: 132 out of 132 files (31.7 MB, uploads/2020/10/planetary-stranding-machine-g.jpg)
+0021.718 () Moving unpacked backup into place...
+0021.745 () Cleaning up rubbish...
+0021.754 () restore_backup(backup_file=backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-uploads7.zip, type=uploads, info=a:2:{s:4:"path";s:53:"/www/wwwroot/www.wire-machines.com/wp-content/uploads";s:11:"description";s:7:"Uploads";}, last_one=)
+0021.754 () Unpacking backup... (backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-uploads7.zip, 32.4 MB)
+0021.755 () Unzipping backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-uploads7.zip to /www/wwwroot/www.wire-machines.com/wp-content/upgrade/42bcc544/ using UpdraftPlus_ZipArchive, starting index 0
+0021.894 () Unzip progress: 83 out of 83 files (32.4 MB, uploads/2020/10/tubular-stranding-machine-c.jpg)
+0021.907 () Moving unpacked backup into place...
+0021.942 () Cleaning up rubbish...
+0021.952 () restore_backup(backup_file=backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-uploads8.zip, type=uploads, info=a:2:{s:4:"path";s:53:"/www/wwwroot/www.wire-machines.com/wp-content/uploads";s:11:"description";s:7:"Uploads";}, last_one=)
+0021.953 () Unpacking backup... (backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-uploads8.zip, 28.5 MB)
+0021.955 () Unzipping backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-uploads8.zip to /www/wwwroot/www.wire-machines.com/wp-content/upgrade/3c093d9a/ using UpdraftPlus_ZipArchive, starting index 0
+0022.065 () Unzip progress: 112 out of 112 files (28.5 MB, uploads/2020/10/cable-coiling-and-packing-machine-f.jpg)
+0022.073 () Moving unpacked backup into place...
+0022.108 () Cleaning up rubbish...
+0022.115 () restore_backup(backup_file=backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-uploads9.zip, type=uploads, info=a:2:{s:4:"path";s:53:"/www/wwwroot/www.wire-machines.com/wp-content/uploads";s:11:"description";s:7:"Uploads";}, last_one=)
+0022.116 () Unpacking backup... (backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-uploads9.zip, 18.6 MB)
+0022.116 () Unzipping backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-uploads9.zip to /www/wwwroot/www.wire-machines.com/wp-content/upgrade/d5ae49a5/ using UpdraftPlus_ZipArchive, starting index 0
+0022.399 () Unzip progress: 535 out of 535 files (27.5 MB, uploads/admin.php)
+0022.410 () Moving unpacked backup into place...
+0022.645 () Cleaning up rubbish...
+0022.664 () Entity: others
+0022.664 () restore_backup(backup_file=backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-others.zip, type=others, info=a:2:{s:4:"path";s:45:"/www/wwwroot/www.wire-machines.com/wp-content";s:11:"description";s:6:"Others";}, last_one=)
+0022.665 () Unpacking backup... (backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-others.zip, 24.9 MB)
+0022.666 () Unzipping backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-others.zip to /www/wwwroot/www.wire-machines.com/wp-content/upgrade/5d8204f9/ using UpdraftPlus_ZipArchive, starting index 0
+0024.019 () Unzip progress: 191 out of 218 files (101.3 MB, cache/autoptimize/css/autoptimize_2fbcfac0767a457f01c5fde0c2babf68.css)
+0024.353 () Unzip progress: 218 out of 218 files (124.5 MB, cache/autoptimize/css/autoptimize_2a736ae3ce74a893a261e65710bc6e94.css)
+0024.371 () Cleaning up rubbish...
+0024.374 () PHP event: code E_WARNING: rmdir(/www/wwwroot/www.wire-machines.com/wp-content/upgrade/5d8204f9): Directory not empty (line 386, wp-admin/includes/class-wp-filesystem-direct.php)
+0024.374 () Error: Failed to delete working directory after restoring. (/www/wwwroot/www.wire-machines.com/wp-content/upgrade/5d8204f9)
+0024.385 () restore_backup(backup_file=backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-others2.zip, type=others, info=a:2:{s:4:"path";s:45:"/www/wwwroot/www.wire-machines.com/wp-content";s:11:"description";s:6:"Others";}, last_one=1)
+0024.386 () Unpacking backup... (backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-others2.zip, 3.7 MB)
+0024.391 () Unzipping backup_2025-08-02-0039_Cable_Machines_Manufacturer_ed792b65e2af-others2.zip to /www/wwwroot/www.wire-machines.com/wp-content/upgrade/632a8f14/ using UpdraftPlus_ZipArchive, starting index 0
+0024.848 () Unzip progress: 31 out of 31 files (29.3 MB, autoptimize_404_handler.php)
+0024.864 () PHP event: code E_WARNING: file_exists(): open_basedir restriction in effect. File(/www/wwwroot/www.wire-machines.com/wp-content/upgrade/632a8f14/autoptimize_404_handler.php/autoptimize_404_handler.php) is not within the allowed path(s): (/www/wwwroot/www.wire-machines.com:/tmp/:/dev/shm/nginx-cache/wp:/www/server/fastcgi_cache) (line 419, wp-admin/includes/class-wp-filesystem-direct.php)
+0024.864 () PHP event: code E_WARNING: file_exists(): open_basedir restriction in effect. File(/www/wwwroot/www.wire-machines.com/wp-content/upgrade/632a8f14/index.php/index.php) is not within the allowed path(s): (/www/wwwroot/www.wire-machines.com:/tmp/:/dev/shm/nginx-cache/wp:/www/server/fastcgi_cache) (line 419, wp-admin/includes/class-wp-filesystem-direct.php)
+0024.894 () Cleaning up rubbish...
+0024.978 () Elementor's CSS directory exists, and will be emptied (so that it will be automatically regenerated)
+0024.999 () Purging cache directory: /www/wwwroot/www.wire-machines.com/wp-content/cache
+0025.145 () Restore successful!
+0025.145 () Restore successful

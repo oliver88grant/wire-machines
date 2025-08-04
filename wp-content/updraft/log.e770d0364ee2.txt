@@ -1,0 +1,123 @@
+0000.007 () Opened log file at time: Sat, 02 Aug 2025 01:59:36 +0000 on https://www.wire-machines.com
+0000.008 () UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.25.6 WP: 6.8.2 PHP: 8.3.22 (fpm-fcgi, Linux ip-172-26-10-136 6.8.0-1029-aws #31-Ubuntu SMP Wed Apr 23 18:42:41 UTC 2025 x86_64) MySQL: 10.11.10-MariaDB-log (max packet size=1073741824) WPLANG: en_US Server: nginx/1.24.0 safe_mode: 0 max_execution_time: 900 memory_limit: 256M (used: 39.9M | 42.5M) multisite: N openssl: OpenSSL 1.1.1o  3 May 2022 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.008 () Free space on disk containing Updraft's temporary directory: 70152.6 MB
+0000.047 () Restore setup, now closing connection and starting restore over AJAX.
+0000.003 () Opened log file at time: Sat, 02 Aug 2025 01:59:37 +0000 on https://www.wire-machines.com
+0000.003 () UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.25.6 WP: 6.8.2 PHP: 8.3.22 (fpm-fcgi, Linux ip-172-26-10-136 6.8.0-1029-aws #31-Ubuntu SMP Wed Apr 23 18:42:41 UTC 2025 x86_64) MySQL: 10.11.10-MariaDB-log (max packet size=1073741824) WPLANG: en_US Server: nginx/1.24.0 safe_mode: 0 max_execution_time: 900 memory_limit: 256M (used: 36.3M | 38.5M) multisite: N openssl: OpenSSL 1.1.1o  3 May 2022 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.003 () Free space on disk containing Updraft's temporary directory: 70152.6 MB
+0000.045 () Ensuring WP_Filesystem is setup for a restore
+0000.045 () WP_Filesystem is setup and ready for a restore
+0000.051 () Restore job started. Entities to restore: plugins, themes, uploads, others, db. Restore options: {"include_unspecified_tables":false,"tables_to_restore":["wp_36d045_options","wp_36d045_users","wp_36d045_usermeta","wp_36d045_commentmeta","wp_36d045_comments","wp_36d045_links","wp_36d045_postmeta","wp_36d045_posts","wp_36d045_term_relationships","wp_36d045_term_taxonomy","wp_36d045_termmeta","wp_36d045_terms"],"tables_to_skip":[],"updraft_encryptionphrase":"","updraft_restorer_wpcore_includewpconfig":false,"updraft_incremental_restore_point":-1}
+0000.053 () PHP event: code E_WARNING: mkdir(): File exists (line 558, wp-admin/includes/class-wp-filesystem-direct.php)
+0000.061 () Entity: db
+0000.061 () restore_backup(backup_file=backup_2025-08-02-0158_test_ba5bffeb162e-db.gz, type=db, info=a:0:{}, last_one=)
+0000.062 () Unpacking backup... (backup_2025-08-02-0158_test_ba5bffeb162e-db.gz, 0.2 Mb)
+0000.062 () PHP event: code E_WARNING: mkdir(): File exists (line 558, wp-admin/includes/class-wp-filesystem-direct.php)
+0000.063 () Database successfully unpacked
+0000.064 () Restoring the database (on a large site this can take a long time - if it times out (which can happen if your web hosting company has configured your hosting to limit resources) then you should use a different method, such as phpMyAdmin)...
+0000.064 () Using direct MySQL access; value of use_mysqli is: 1
+0000.064 () SQL compatibility mode is: NO_AUTO_VALUE_ON_ZERO,NO_ENGINE_SUBSTITUTION
+0000.125 () Max packet size: 1024 MB
+0000.125 () Entering maintenance mode
+0000.125 () Enabling Maintenance mode&#8230;
+0000.149 () Backup of: https://www.wire-machines.com
+0000.151 () Content URL: https://www.wire-machines.com/wp-content
+0000.151 () Uploads URL: http://www.wire-machines.com/wp-content/uploads
+0000.152 () Old table prefix: wp_36d045_
+0000.152 () UpdraftPlus plugin slug: updraftplus/updraftplus.php
+0000.152 () Site information: multisite=0
+0000.152 () Site information: sql_mode=NO_ENGINE_SUBSTITUTION
+0000.154 () Skipped execution of SQL statement (unwanted or internally handled type=18): /*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;
+0000.155 () New table prefix: 17_
+0000.167 () Processing table (InnoDB): wp_36d045_options - will restore as: 17_options
+0000.313 () Atomic restore: dropping original table (wp_36d045_options)
+0000.324 () Atomic restore: renaming new table (17_options) to final table name (wp_36d045_options)
+0000.334 () Restoring prior UD configuration (table: wp_36d045_options; keys: 4)
+0000.349 () Processing table (InnoDB): wp_36d045_users - will restore as: 17_users
+0000.387 () Atomic restore: dropping original table (wp_36d045_users)
+0000.397 () Atomic restore: renaming new table (17_users) to final table name (wp_36d045_users)
+0000.409 () Processing table (InnoDB): wp_36d045_usermeta - will restore as: 17_usermeta
+0000.436 () Atomic restore: dropping original table (wp_36d045_usermeta)
+0000.446 () Atomic restore: renaming new table (17_usermeta) to final table name (wp_36d045_usermeta)
+0000.456 () Processing table (InnoDB): wp_36d045_commentmeta - will restore as: 17_commentmeta
+0000.486 () Atomic restore: dropping original table (wp_36d045_commentmeta)
+0000.495 () Atomic restore: renaming new table (17_commentmeta) to final table name (wp_36d045_commentmeta)
+0000.505 () Processing table (InnoDB): wp_36d045_comments - will restore as: 17_comments
+0000.542 () Atomic restore: dropping original table (wp_36d045_comments)
+0000.551 () Atomic restore: renaming new table (17_comments) to final table name (wp_36d045_comments)
+0000.561 () Processing table (InnoDB): wp_36d045_links - will restore as: 17_links
+0000.587 () Atomic restore: dropping original table (wp_36d045_links)
+0000.596 () Atomic restore: renaming new table (17_links) to final table name (wp_36d045_links)
+0000.606 () Processing table (InnoDB): wp_36d045_postmeta - will restore as: 17_postmeta
+0000.636 () Atomic restore: dropping original table (wp_36d045_postmeta)
+0000.645 () Atomic restore: renaming new table (17_postmeta) to final table name (wp_36d045_postmeta)
+0000.655 () Processing table (InnoDB): wp_36d045_posts - will restore as: 17_posts
+0000.697 () Atomic restore: dropping original table (wp_36d045_posts)
+0000.708 () Atomic restore: renaming new table (17_posts) to final table name (wp_36d045_posts)
+0000.718 () Processing table (InnoDB): wp_36d045_term_relationships - will restore as: 17_term_relationships
+0000.745 () Atomic restore: dropping original table (wp_36d045_term_relationships)
+0000.752 () Atomic restore: renaming new table (17_term_relationships) to final table name (wp_36d045_term_relationships)
+0000.762 () Processing table (InnoDB): wp_36d045_term_taxonomy - will restore as: 17_term_taxonomy
+0000.793 () Atomic restore: dropping original table (wp_36d045_term_taxonomy)
+0000.802 () Atomic restore: renaming new table (17_term_taxonomy) to final table name (wp_36d045_term_taxonomy)
+0000.812 () Processing table (InnoDB): wp_36d045_termmeta - will restore as: 17_termmeta
+0000.840 () Atomic restore: dropping original table (wp_36d045_termmeta)
+0000.850 () Atomic restore: renaming new table (17_termmeta) to final table name (wp_36d045_termmeta)
+0000.860 () Processing table (InnoDB): wp_36d045_terms - will restore as: 17_terms
+0000.879 () Skipped execution of SQL statement (unwanted or internally handled type=18): /*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
+0000.900 () UpdraftVault: this site has not been connected - check your settings
+0000.981 () Amazon S3: Set region (UpdraftPlus_S3): us-west-1
+0000.981 () Amazon S3: Set endpoint: s3-us-west-1.amazonaws.com
+0001.092 () Unlocking database and leaving maintenance mode
+0001.092 () Disabling Maintenance mode&#8230;
+0001.093 () Atomic restore: dropping original table (wp_36d045_terms)
+0001.103 () Atomic restore: renaming new table (17_terms) to final table name (wp_36d045_terms)
+0001.113 () Finished: lines processed: 44 in 1.04 seconds
+0001.114 () Cleaning up rubbish...
+0001.114 () Begin search and replace (updraftplus_restored_db)
+0001.114 () [Database-replace-site-url] Database: search and replace site URL
+0001.114 () This option was not selected.
+0001.126 () Entity: plugins
+0001.126 () restore_backup(backup_file=backup_2025-08-02-0158_test_ba5bffeb162e-plugins.zip, type=plugins, info=a:3:{s:4:"path";s:53:"/www/wwwroot/www.wire-machines.com/wp-content/plugins";s:11:"description";s:7:"Plugins";s:20:"singular_description";s:6:"Plugin";}, last_one=)
+0001.127 () Unpacking backup... (backup_2025-08-02-0158_test_ba5bffeb162e-plugins.zip, 7.5 MB)
+0001.129 () Unzipping backup_2025-08-02-0158_test_ba5bffeb162e-plugins.zip to /www/wwwroot/www.wire-machines.com/wp-content/upgrade/abe68352/ using UpdraftPlus_ZipArchive, starting index 0
+0001.408 () Unzip progress: 1002 out of 1542 files (19.6 MB, plugins/updraftplus/vendor/guzzle/guzzle/src/Guzzle/Inflection/PreComputedInflector.php)
+0001.530 () Unzip progress: 1542 out of 1542 files (26.2 MB, plugins/updraftplus/js/updraft-admin-restore.js)
+0001.532 () Moving old data: filesystem method / updraft_dir is potentially possible
+0001.532 () Moving old data: can potentially use wp_filesystem method / -old
+0001.532 () Moving old data out of the way...
+0001.688 () Top-level entities being moved: index.php, akismet, hello.php, nginx-helper, updraftplus
+0001.690 () Moving unpacked backup into place...
+0001.855 () Top-level entities being moved: index.php, akismet, hello.php, nginx-helper, updraftplus
+0001.857 () Cleaning up rubbish...
+0001.867 () Entity: themes
+0001.867 () restore_backup(backup_file=backup_2025-08-02-0158_test_ba5bffeb162e-themes.zip, type=themes, info=a:3:{s:4:"path";s:52:"/www/wwwroot/www.wire-machines.com/wp-content/themes";s:11:"description";s:6:"Themes";s:20:"singular_description";s:5:"Theme";}, last_one=)
+0001.868 () Unpacking backup... (backup_2025-08-02-0158_test_ba5bffeb162e-themes.zip, 12.6 MB)
+0001.868 () Unzipping backup_2025-08-02-0158_test_ba5bffeb162e-themes.zip to /www/wwwroot/www.wire-machines.com/wp-content/upgrade/c240591b/ using UpdraftPlus_ZipArchive, starting index 0
+0001.980 () Unzip progress: 437 out of 437 files (13.6 MB, themes/twentytwentythree/assets/fonts/inter/Inter-VariableFont_slnt,wght.ttf)
+0001.983 () Moving old data: filesystem method / updraft_dir is potentially possible
+0001.983 () Moving old data: can potentially use wp_filesystem method / -old
+0001.983 () Moving old data out of the way...
+0002.019 () Top-level entities being moved: index.php, twentytwentyfive, twentytwentyfour, twentytwentythree
+0002.020 () Moving unpacked backup into place...
+0002.062 () Top-level entities being moved: index.php, twentytwentyfive, twentytwentyfour, twentytwentythree
+0002.063 () Cleaning up rubbish...
+0002.074 () Entity: uploads
+0002.074 () restore_backup(backup_file=backup_2025-08-02-0158_test_ba5bffeb162e-uploads.zip, type=uploads, info=a:2:{s:4:"path";s:53:"/www/wwwroot/www.wire-machines.com/wp-content/uploads";s:11:"description";s:7:"Uploads";}, last_one=)
+0002.074 () Unpacking backup... (backup_2025-08-02-0158_test_ba5bffeb162e-uploads.zip, 0 MB)
+0002.075 () Unzipping backup_2025-08-02-0158_test_ba5bffeb162e-uploads.zip to /www/wwwroot/www.wire-machines.com/wp-content/upgrade/a62e02b3/ using UpdraftPlus_ZipArchive, starting index 0
+0002.080 () Unzip progress: 4 out of 4 files (0 B, uploads/nginx-helper/nginx.log)
+0002.081 () Moving old data: filesystem method / updraft_dir is potentially possible
+0002.081 () Moving old data: can potentially use wp_filesystem method / -old
+0002.081 () Moving old data out of the way...
+0002.083 () Moving unpacked backup into place...
+0002.084 () Cleaning up rubbish...
+0002.094 () Entity: others
+0002.094 () restore_backup(backup_file=backup_2025-08-02-0158_test_ba5bffeb162e-others.zip, type=others, info=a:2:{s:4:"path";s:45:"/www/wwwroot/www.wire-machines.com/wp-content";s:11:"description";s:6:"Others";}, last_one=1)
+0002.094 () Unpacking backup... (backup_2025-08-02-0158_test_ba5bffeb162e-others.zip, 0 MB)
+0002.095 () Unzipping backup_2025-08-02-0158_test_ba5bffeb162e-others.zip to /www/wwwroot/www.wire-machines.com/wp-content/upgrade/5acd38c4/ using UpdraftPlus_ZipArchive, starting index 0
+0002.100 () Unzip progress: 1 out of 1 files (28 B, index.php)
+0002.100 () PHP event: code E_WARNING: file_exists(): open_basedir restriction in effect. File(/www/wwwroot/www.wire-machines.com/wp-content/upgrade/5acd38c4/index.php/index.php) is not within the allowed path(s): (/www/wwwroot/www.wire-machines.com:/tmp/:/dev/shm/nginx-cache/wp:/www/server/fastcgi_cache) (line 419, wp-admin/includes/class-wp-filesystem-direct.php)
+0002.101 () Cleaning up rubbish...
+0002.124 () Restore successful!
+0002.124 () Restore successful
